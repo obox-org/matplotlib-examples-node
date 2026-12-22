@@ -1,0 +1,7 @@
+{
+  "ext.name": "Matplotlib Examples (Node)",
+  "ext.desc": "8-chart Matplotlib scientific visualization gallery powered by Node/JS @obox/api + obox_py.pyd",
+  "app.name": "Matplotlib Gallery (Node)",
+  "app.desc": "Render rich Matplotlib charts via Node SDK -> obox_py.pyd",
+  "cmd.openApp": "Open Matplotlib Examples (Node)"
+}

@@ -1,0 +1,7 @@
+{
+  "ext.name": "Matplotlib 图表示例 (Node)",
+  "ext.desc": "基于 Node/JS @obox/api 与 obox_py.pyd 后端的 8 种 Matplotlib 交互式图表画廊",
+  "app.name": "Matplotlib 图表 (Node)",
+  "app.desc": "Node SDK 调用 obox_py.pyd 渲染多种 Matplotlib 图表",
+  "cmd.openApp": "打开 Matplotlib 图表示例 (Node)"
+}
